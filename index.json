@@ -851,5 +851,13 @@
       ],
       "hasMonthJson": true
     }
+  },
+  "2027": {
+    "01": {
+      "days": [
+        "01"
+      ],
+      "hasMonthJson": false
+    }
   }
 }
